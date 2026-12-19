@@ -38,6 +38,10 @@ Each module uses the [Model Context Protocol](https://modelcontextprotocol.io/) 
 
 These tools support research and screening. A runnable model or returned result is not automatically scientifically qualified, clinically appropriate, or ready for a regulatory decision. Review important outputs independently and follow each upstream data provider's access, rate-limit, license, and attribution terms.
 
+## Research and contributors
+
+[Ivo Djidrovski, PhD](https://github.com/senseibelbi) develops ToxMCP and authored the [ToxMCP preprint](https://doi.org/10.64898/2026.02.06.703989). His profile lists related research and ways to work with him.
+
 ## Build with us
 
 Contributions are welcome. Start with the repository that owns the tool you want to improve and read its local guidance. Organization-wide defaults are available in our [contributing guide](../CONTRIBUTING.md) and [security policy](../SECURITY.md).
