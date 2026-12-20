@@ -10,7 +10,7 @@
 
 The tools connect to AI assistants through the [Model Context Protocol](https://modelcontextprotocol.io/) (MCP). You can use them individually or together. Each repository also includes examples you can explore without an AI assistant.
 
-[Explore the suite](https://github.com/ToxMCP/toxmcp#readme) · [Read the preprint](https://doi.org/10.64898/2026.02.06.703989) · [Work with in4R](#work-with-in4r)
+[Explore the suite](https://github.com/ToxMCP/toxmcp#readme) · [Read the preprint](https://doi.org/10.64898/2026.02.06.703989) · [Work with in4R](#user-content-work-with-in4r)
 
 ## Start with a question
 
