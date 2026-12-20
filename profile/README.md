@@ -4,46 +4,42 @@
 
 # ToxMCP
 
-**Open toxicology tools for AI assistants, built so people can inspect the evidence, trace the sources, and see the uncertainty.**
+**ToxMCP helps safety assessors use AI to trace a finding to its source, compare exposure scenarios and see which assumptions change the answer.**
 
-Each module uses the [Model Context Protocol](https://modelcontextprotocol.io/) (MCP), an open standard that lets compatible AI assistants call external tools. Use one module on its own, connect several into a workflow, or explore the code and evidence without an AI assistant.
+[Ivo Djidrovski, PhD](https://www.in4r.ai/founder), founder of [in4R](https://www.in4r.ai), develops this open-source suite for computational toxicology and next-generation risk assessment (NGRA).
 
-## Start exploring
+The tools connect to AI assistants through the [Model Context Protocol](https://modelcontextprotocol.io/) (MCP). You can use them individually or together. Each repository also includes examples you can explore without an AI assistant.
 
-1. **[Browse the suite guide](https://github.com/ToxMCP/toxmcp)** to understand the tools and choose a starting point.
-2. **[Start with CompTox](https://github.com/ToxMCP/comptox-mcp)** for source-linked chemical identity and screening evidence from the U.S. Environmental Protection Agency.
-3. **[Read the preprint](https://doi.org/10.64898/2026.02.06.703989)** for the scientific background.
+[Explore the suite](https://github.com/ToxMCP/toxmcp#readme) · [Read the preprint](https://doi.org/10.64898/2026.02.06.703989) · [Work with in4R](#work-with-in4r)
 
-## Find your tool
+## Start with a question
 
-| If you want to explore… | Start here |
+| What do you need to check? | Explore the tool |
 | --- | --- |
-| Chemical identity and screening evidence | [CompTox MCP](https://github.com/ToxMCP/comptox-mcp) |
-| Exposure scenarios | [Direct-Use Exposure MCP](https://github.com/ToxMCP/direct-use-exposure-mcp) |
-| Food-mediated dietary exposure screening | [Dietary Exposure MCP](https://github.com/ToxMCP/dietary-exposure-mcp) |
-| Environmental fate | [Environmental Fate MCP](https://github.com/ToxMCP/environmental-fate-mcp) |
-| Kinetics and internal dose | [Physiologically Based Pharmacokinetic (PBPK) MCP](https://github.com/ToxMCP/pbpk-mcp) |
-| Mechanistic pathways | [Adverse Outcome Pathway (AOP) MCP](https://github.com/ToxMCP/aop-mcp) |
-| Chemical grouping and read-across | [OECD QSAR Toolbox MCP](https://github.com/ToxMCP/oqt-mcp), for quantitative structure–activity relationships |
-| Rapid screening of absorption, distribution, metabolism, excretion, and toxicity | [ADMETlab MCP](https://github.com/ToxMCP/admetlab-mcp) |
+| Which ToxCast assays in EPA CompTox show activity for this chemical? | [CompTox MCP](https://github.com/ToxMCP/comptox-mcp#readme) |
+| Could a spray nozzle use less cleaner but increase inhalation exposure? | [Direct-Use Exposure MCP](https://github.com/ToxMCP/direct-use-exposure-mcp#readme) |
+| Which foods contribute most to a child’s intake of a contaminant? | [Dietary Exposure MCP](https://github.com/ToxMCP/dietary-exposure-mcp#readme) |
+| Could sampling at the end of the month miss the peak concentration in water? | [Environmental Fate MCP](https://github.com/ToxMCP/environmental-fate-mcp#readme) |
+| Can kidney exposure double while plasma exposure barely changes? | [PBPK MCP](https://github.com/ToxMCP/pbpk-mcp#readme) for physiologically based pharmacokinetic modelling |
+| Which steps in an adverse outcome pathway do the assays support? | [AOP MCP](https://github.com/ToxMCP/aop-mcp#readme) |
+| Does the study design support a dose-response analysis of chromatin accessibility? | [Epigenomics MCP](https://github.com/ToxMCP/epigenomics-mcp#readme) |
+| Which analogues would you keep for read-across, and why? | [OECD QSAR Toolbox (O-QT MCP)](https://github.com/ToxMCP/oqt-mcp#readme) |
+| Was permeability measured or predicted, and which compound needs testing? | [ADMETlab MCP](https://github.com/ToxMCP/admetlab-mcp#readme) |
 
-## What makes ToxMCP useful
+## Work with in4R
 
-- **Evidence you can trace:** results keep source links and provenance close at hand.
-- **Boundaries you can see:** assumptions, limitations, and uncertainty stay visible.
-- **Pieces you can combine:** structured results can move between compatible tools.
-- **People stay in control:** screening evidence remains clearly separated from stronger scientific conclusions.
+Start with an assessment your team has already completed. In a [pilot with in4R](https://www.in4r.ai/pilot), compare an AI-assisted review with your own findings. Which sources did the assistant miss? Where did it save time? Which steps need closer expert review?
 
-## A quick reality check
+Ivo helps teams [integrate ToxMCP into their AI assistants](https://www.in4r.ai/services/toxicology-ai-agents) and [design next-generation risk assessments](https://www.in4r.ai/services/next-generation-risk-assessment). His [AI strategy workshops and hands-on training](https://www.in4r.ai/training) help experts choose where to start and practise checking AI outputs against the evidence.
 
-These tools support research and screening. A runnable model or returned result is not automatically scientifically qualified, clinically appropriate, or ready for a regulatory decision. Review important outputs independently and follow each upstream data provider's access, rate-limit, license, and attribution terms.
+## How to interpret results
 
-## Research and contributors
+ToxMCP supports research and screening. Before using a result in a safety assessment, check the source data, the model’s assumptions and whether the method fits your question. A successful run alone cannot establish safety or regulatory acceptability.
 
-[Ivo Djidrovski, PhD](https://github.com/senseibelbi) develops ToxMCP and authored the [ToxMCP preprint](https://doi.org/10.64898/2026.02.06.703989). His profile lists related research and ways to work with him.
+Follow each data provider’s access, rate limit, licensing and attribution terms.
 
-## Build with us
+## Research and contributions
 
-Contributions are welcome. Start with the repository that owns the tool you want to improve and read its local guidance. Organization-wide defaults are available in our [contributing guide](../CONTRIBUTING.md) and [security policy](../SECURITY.md).
+See [Ivo’s GitHub profile](https://github.com/senseibelbi) for related projects. To contribute, start with the relevant repository and its local guidance. See also the [contributing guide](../CONTRIBUTING.md) and [security policy](../SECURITY.md).
 
 ToxMCP was developed in part through the [VHP4Safety](https://github.com/VHP4Safety) project and related computational-toxicology research. Funding included the Dutch Research Council (NWO), grant `NWA.1292.19.272`.
